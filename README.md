@@ -125,12 +125,27 @@ benchmark charts is Periplus.
 
 ## Source and paper
 
+Periplus is described in [*Rethinking Document Indexing for LLM-based
+Analysis*](https://arxiv.org/abs/2611.31679) by Donna Pham, Zhongwei Xu, Siyuan Dong,
+Haotian Gong, and Lin Ma, accepted at CIDR 2027.
+
+```bibtex
+@inproceedings{pham2027periplus,
+  title = {Rethinking Document Indexing for {LLM}-based Analysis},
+  author = {Pham, Donna and Xu, Zhongwei and Dong, Siyuan and Gong, Haotian and Ma, Lin},
+  booktitle = {Conference on Innovative Data Systems Research (CIDR)},
+  year = {2027},
+  url = {https://arxiv.org/abs/2611.31679}
+}
+```
+
 Prepared from research source commit
 `513c635dcbcc3cca381fb753fbc8c40dccec9c88`, with release-specific portability fixes,
 a standalone entrypoint, documentation, and CI. Core code is in
 `src/wiki_index/pipeline.py`, `methods/llm_index/balance_window.py`, and
 `methods/llm_index/verify_tree.py`.
 
-Paper title: *Indexing Long Documents for LLM-Based Analysis*. A public paper URL
-and finalized citation have not been supplied; add them when available. This
-repository URL can be linked directly from the paper.
+## License
+
+This repository is licensed under the Apache License, Version 2.0. See
+[LICENSE](LICENSE) for the full text.
